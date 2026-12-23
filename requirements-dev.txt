@@ -1,6 +1,6 @@
 -r requirements-lintrunner.txt
 cerberus
-cryptography>=44.0.0
+cryptography>=51.0.1
 flatbuffers
 jinja2
 markupsafe
